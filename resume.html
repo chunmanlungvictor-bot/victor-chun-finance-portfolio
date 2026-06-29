@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victor Chun — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0c1a2e;
+      --gold: #c9a227;
+      --text: #2c3e50;
+      --muted: #5a6b7d;
+      --border: #dde3ea;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.45;
+      color: var(--text);
+      background: #e8eaed;
+      padding: 2rem 1rem;
+    }
+
+    .toolbar {
+      max-width: 8.5in;
+      margin: 0 auto 1rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .toolbar button, .toolbar a {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .btn-print { background: var(--gold); color: var(--navy); }
+    .btn-back { background: var(--navy); color: #fff; }
+
+    .page {
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0.55in 0.6in;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    }
+
+    header.resume-header {
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26pt;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      font-size: 11pt;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 0.2rem;
+    }
+
+    .contact-line {
+      margin-top: 0.45rem;
+      font-size: 9.5pt;
+      color: var(--muted);
+    }
+
+    .contact-line a { color: var(--navy); text-decoration: none; }
+
+    h2 {
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.2rem;
+      margin: 0.85rem 0 0.45rem;
+    }
+
+    .summary { color: var(--muted); font-size: 10pt; }
+
+    .entry { margin-bottom: 0.65rem; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .entry-title { font-weight: 700; color: var(--navy); font-size: 10.5pt; }
+    .entry-org { font-weight: 600; }
+    .entry-date { font-size: 9.5pt; color: var(--muted); white-space: nowrap; }
+
+    .entry-role { font-size: 9.5pt; color: var(--gold); font-weight: 600; margin: 0.1rem 0 0.2rem; }
+
+    ul { padding-left: 1.1rem; }
+    li { margin-bottom: 0.15rem; color: var(--muted); font-size: 10pt; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem 1.5rem;
+    }
+
+    .skill-group strong {
+      display: block;
+      font-size: 9.5pt;
+      color: var(--navy);
+      margin-bottom: 0.15rem;
+    }
+
+    .skill-group span { font-size: 9.5pt; color: var(--muted); }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; padding: 0.45in 0.5in; max-width: none; }
+      a { color: inherit; }
+    }
+
+    @media (max-width: 700px) {
+      .skills-grid, .two-col { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="btn-print" onclick="window.print()">Save as PDF / Print</button>
+    <a class="btn-back" href="index.html">← Back to Portfolio</a>
+  </div>
+
+  <div class="page">
+    <header class="resume-header">
+      <h1>Victor Chun</h1>
+      <p class="subtitle">Product, Strategy &amp; Finance — Energy AI &amp; Cross-Border Operations</p>
+      <p class="contact-line">
+        San Diego, CA ·
+        <a href="mailto:chunmanlungvictor@gmail.com">chunmanlungvictor@gmail.com</a> ·
+        (858) 381-7925 ·
+        <a href="https://linkedin.com/in/victor-chun-573181272">linkedin.com/in/victor-chun-573181272</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        Cross-border product, strategy, and finance operator working across energy AI, infrastructure,
+        real-asset operations, M&amp;A strategy, and deep-tech investment research. Experience spans
+        energy-AI product definition (VolteAI), UK commercial real-estate asset operations, HKU-linked
+        healthcare-AI and compute-infrastructure diligence, regulated-market M&amp;A, and founder-side
+        treasury. Economics degree (SDSU); fluent in English and Mandarin, native Cantonese.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">WCEEG Tech / VolteAI</span> · <span class="entry-org">Energy AI Platform</span></div>
+          <span class="entry-date">Current</span>
+        </div>
+        <p class="entry-role">Product, Strategy &amp; Energy-Infrastructure Support</p>
+        <ul>
+          <li>Drove product and technical planning for a distributed-energy operating platform: business plan, PRD, API specification, engineering blueprint, MVP scope, and UX structure.</li>
+          <li>Defined hardware-integration logic (solar, battery, HVAC, EV, grid), success metrics (MRR, savings/home, uptime, retention), and investor-facing DEOS infrastructure positioning.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Lions Capital / LCM</span> · <span class="entry-org">London, UK</span></div>
+          <span class="entry-date">2024 – Present</span>
+        </div>
+        <p class="entry-role">Project Manager / Asset Operations Support</p>
+        <ul>
+          <li>Supported UK commercial real-estate operations for 165 Fleet Street (87,359 sq ft) and 24 Martin Lane (33,007 sq ft); owner EVI UK Investment 2 SARL, managed via Knight Frank, audited by BDO.</li>
+          <li>Reviewed service-charge budgets of £600K–£730K, leasing &amp; VAT economics; tracked H&amp;S compliance at 98%, arrears, and insurance renewals; translated UK reporting into an owner-side control memo.</li>
+          <li>Supported Owner's Representative construction cost-control across JCT / NEC4 contracts — contingency, change-order control, retention, and EPC / MEES compliance.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">HKU Healthcare AI &amp; Compute Infrastructure</span> · <span class="entry-org">Hong Kong</span></div>
+          <span class="entry-date">Recent</span>
+        </div>
+        <p class="entry-role">Research Lead (Lions Capital) — Investment Diligence &amp; Commercialization</p>
+        <ul>
+          <li>Led company research and diligence across HKU-linked deep-tech opportunities — PenTide intranasal-peptide commercialization, preventive-health AI, and clean-energy chemistry.</li>
+          <li>Helped structure an AI data-center build-and-repay model (operator funds construction; university repays over time) plus a new applied-AI education program. Confidential terms withheld under NDA.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Three-Company Strategic Integration Project</span> · <span class="entry-org">United States</span></div>
+          <span class="entry-date">2025</span>
+        </div>
+        <p class="entry-role">Project Lead — M&amp;A Diligence, Integration &amp; Go-Public Readiness</p>
+        <ul>
+          <li>Led merger thesis, diligence checklist, governance logic, and investor-facing platform strategy for a regulated consumer-products group (limited-license position; 16,000+ customers).</li>
+          <li>Reviewed a SEC-qualified Reg A+ raise (up to $42M) and regulated-market tax exposure (~15% excise plus IRC §280E) within the go-public pathway.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Hong Kong Minda</span> · <span class="entry-org">Hong Kong / China</span></div>
+          <span class="entry-date">2025 – Present</span>
+        </div>
+        <p class="entry-role">Founder / Owner — Company Treasury &amp; Capital Management</p>
+        <ul>
+          <li>Founder-operated multi-currency HSBC treasury (HKD / USD / GBP); rough capital under management ~HK$5M+, ~US$1M, and ~£5M+ as company owner.</li>
+          <li>Managed business-banking setup, time-deposit placement, cross-border payment verification, and formal bank documentation.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">AI-Assisted Import / Export Venture</span> · <span class="entry-org">China / North America</span></div>
+          <span class="entry-date">2019 – Present</span>
+        </div>
+        <p class="entry-role">Supplier Diligence &amp; Commercial Operations Lead</p>
+        <ul>
+          <li>Visited factories in China, evaluated 12+ suppliers, supported contract terms, and managed a 5-person support team using AI-assisted sourcing workflows.</li>
+          <li>Built market, competitor, and pro forma materials covering MSRP, COGS, funding, and break-even analysis (~235–268 units), tied to U.S. mid-tier market positioning.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div><span class="entry-title">Detonate Surf Co.</span> · <span class="entry-org">San Diego, CA</span></div>
+          <span class="entry-date">Jun – Dec 2022</span>
+        </div>
+        <p class="entry-role">International Sales / Vendor Relations</p>
+        <ul>
+          <li>Coordinated international vendor communication and sourcing, contributing to a ~7% margin-efficiency improvement through cost optimization.</li>
+          <li>Gained exposure to bookkeeping, QuickBooks, and P&amp;L support in a small-company environment.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <div><span class="entry-title">San Diego State University</span></div>
+            <span class="entry-date">2022 – 2023+</span>
+          </div>
+          <p class="entry-role">Bachelor's degree in Economics</p>
+          <ul>
+            <li>Coursework: Applied Data Analysis (RStudio), Money &amp; Banking, Monetary Theory &amp; Policy, Mathematical International Trade Theory, Business Statistics, Information Systems.</li>
+            <li>Leadership &amp; Activities: Founding Father, Beta Theta Pi (Epsilon Beta Chapter); AMD Stock Pitch Team Lead (SPC Team 4); Finance &amp; Investment Society; Entrepreneurs Club; Model United Nations.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <ul>
+          <li>VolteAI energy-AI platform — PRD, API spec, MVP scope &amp; investor positioning</li>
+          <li>HKU deep-tech diligence — biotech, preventive-health AI &amp; AI data-center finance</li>
+          <li>AMD stock pitch — DCF/comparables valuation, HOLD call, catalysts &amp; risks</li>
+          <li>UK service-charge review &amp; Owner's Representative construction cost control</li>
+          <li>Regulated-market M&amp;A diligence checklist &amp; Reg A+ go-public review</li>
+        </ul>
+      </section>
+    </div>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <strong>Product &amp; Strategy</strong>
+          <span>Product definition (business plan, PRD, API spec), roadmap &amp; MVP scope, energy-AI / IoT integration logic, go-to-market, success metrics, investor positioning</span>
+        </div>
+        <div class="skill-group">
+          <strong>Finance &amp; Analysis</strong>
+          <span>Due diligence, pro forma &amp; unit economics, service-charge review, investment thesis, infrastructure / project-finance framing, market sizing</span>
+        </div>
+        <div class="skill-group">
+          <strong>Domains</strong>
+          <span>Energy AI &amp; distributed energy, UK real assets &amp; construction cost control, healthcare / deep-tech investment, regulated-market M&amp;A, AI-assisted sourcing</span>
+        </div>
+        <div class="skill-group">
+          <strong>Tools &amp; Languages</strong>
+          <span>Excel, PowerPoint, Word, QuickBooks, RStudio; English &amp; Mandarin (fluent), Cantonese (native), basic French; markets: U.S., UK, HK, China, Middle East</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

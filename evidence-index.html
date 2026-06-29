@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Victor Chun — Private Evidence Index</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0c1a2e;
+      --gold: #c9a227;
+      --text: #2c3e50;
+      --muted: #5a6b7d;
+      --border: #dde3ea;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.5;
+      color: var(--text);
+      background: #e8eaed;
+      padding: 2rem 1rem;
+    }
+
+    .toolbar {
+      max-width: 8.5in;
+      margin: 0 auto 1rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .toolbar button, .toolbar a {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .btn-print { background: var(--gold); color: var(--navy); }
+    .btn-back { background: var(--navy); color: #fff; }
+
+    .page {
+      max-width: 8.5in;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0.6in;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    }
+
+    header.doc-header {
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24pt;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+
+    .subtitle { font-size: 11pt; color: var(--gold); font-weight: 600; margin-top: 0.2rem; }
+    .meta-line { margin-top: 0.4rem; font-size: 9.5pt; color: var(--muted); }
+    .meta-line a { color: var(--navy); text-decoration: none; }
+
+    .note {
+      background: #faf8f2;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      font-size: 9.5pt;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+    .note strong { color: var(--navy); }
+
+    .project { margin-bottom: 1.1rem; page-break-inside: avoid; }
+
+    .project-head {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .project-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .project-title { font-weight: 700; color: var(--navy); font-size: 11.5pt; }
+    .project-meta { font-size: 9pt; color: var(--muted); margin-left: auto; white-space: nowrap; }
+
+    .nda {
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #b45309;
+      background: rgba(180, 83, 9, 0.1);
+      border: 1px solid rgba(180, 83, 9, 0.3);
+      padding: 0.05rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    ul { padding-left: 1.2rem; columns: 2; column-gap: 1.5rem; }
+    li { margin-bottom: 0.18rem; color: var(--muted); font-size: 9.8pt; break-inside: avoid; }
+
+    footer.doc-footer {
+      margin-top: 1.25rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 8.5pt;
+      color: var(--muted);
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; padding: 0.45in 0.5in; max-width: none; }
+      a { color: inherit; }
+    }
+
+    @media (max-width: 700px) {
+      ul { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="btn-print" onclick="window.print()">Save as PDF / Print</button>
+    <a class="btn-back" href="index.html">← Back to Portfolio</a>
+  </div>
+
+  <div class="page">
+    <header class="doc-header">
+      <h1>Private Evidence Index</h1>
+      <p class="subtitle">Victor Chun — Project Work Products</p>
+      <p class="meta-line">
+        San Diego, CA ·
+        <a href="mailto:chunmanlungvictor@gmail.com">chunmanlungvictor@gmail.com</a> ·
+        (858) 381-7925 ·
+        <a href="https://linkedin.com/in/victor-chun-573181272">linkedin.com/in/victor-chun-573181272</a>
+      </p>
+    </header>
+
+    <div class="note">
+      <strong>Confidentiality note.</strong> Some materials below involve private-company information, investor
+      materials, regulated industries, or internal operating documents. This index lists work products by project
+      to demonstrate that evidence exists; confidential figures and NDA-restricted details are withheld. Specific
+      documents can be reviewed in appropriate professional settings on request.
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">1</span>
+        <span class="project-title">WCEEG / VolteAI — Energy AI Platform</span>
+        <span class="project-meta">Product · Strategy · Finance</span>
+      </div>
+      <ul>
+        <li>Business plan &amp; product narrative</li>
+        <li>PRD (product requirements document)</li>
+        <li>API specification</li>
+        <li>Engineering specification</li>
+        <li>Hardware-integration notes</li>
+        <li>MVP scope &amp; app/UX screens</li>
+        <li>Investor-facing website / platform copy</li>
+        <li>DEOS distributed-energy materials &amp; model review</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">2</span>
+        <span class="project-title">Lions Capital — UK Asset Operations</span>
+        <span class="project-meta">London, UK</span>
+      </div>
+      <ul>
+        <li>165 Fleet St &amp; 24 Martin Lane client reports</li>
+        <li>Service-charge budgets &amp; variance analysis</li>
+        <li>BDO audit pack materials</li>
+        <li>JCT / NEC4 cost-monitoring (Owner's Rep)</li>
+        <li>VAT / service-charge correspondence</li>
+        <li>Leasing offer materials</li>
+        <li>Owner-control memo</li>
+        <li>Advisor coordination records</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">3</span>
+        <span class="project-title">HKU Healthcare AI &amp; Compute Infrastructure</span>
+        <span class="project-meta"><span class="nda">NDA</span> · Hong Kong</span>
+      </div>
+      <ul>
+        <li>PenTide commercialization deck (review)</li>
+        <li>Preventive-health AI program scope</li>
+        <li>Green-hydrogen catalyst proposal</li>
+        <li>AI data-center project &amp; education plan</li>
+        <li>Diligence notes</li>
+        <li>Commercialization (落地) framing</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">4</span>
+        <span class="project-title">Three-Company Strategic Integration</span>
+        <span class="project-meta">United States</span>
+      </div>
+      <ul>
+        <li>Operating-company diligence report</li>
+        <li>Due-diligence checklist</li>
+        <li>Merger thesis</li>
+        <li>Investor questions</li>
+        <li>Company comparison materials</li>
+        <li>Vertical-integration proposal &amp; alliance deck</li>
+        <li>Reg A+ go-public pathway review</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">5</span>
+        <span class="project-title">AI-Assisted Import / Export</span>
+        <span class="project-meta">China / North America</span>
+      </div>
+      <ul>
+        <li>Supplier evaluations (12+)</li>
+        <li>Factory-visit notes</li>
+        <li>Pro forma &amp; break-even model</li>
+        <li>Competitor &amp; market-sizing reports</li>
+        <li>AI-assisted sourcing workflow</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">6</span>
+        <span class="project-title">Hong Kong Minda — Treasury &amp; Capital</span>
+        <span class="project-meta">Founder / owner</span>
+      </div>
+      <ul>
+        <li>Multi-currency HSBC structure (HKD / USD / GBP)</li>
+        <li>Rough capital under management: ~HK$5M+ · ~US$1M · ~£5M+</li>
+        <li>Time-deposit &amp; cross-border transfer records</li>
+        <li>Account transfer forms &amp; payment verification</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-num">7</span>
+        <span class="project-title">AMD Pitch · Detonate Surf</span>
+        <span class="project-meta">Research · Operations</span>
+      </div>
+      <ul>
+        <li>AMD pitch packet &amp; DCF/comparables model</li>
+        <li>Detonate Surf recommendation letter</li>
+        <li>Vendor / sourcing &amp; cost-optimization materials</li>
+      </ul>
+    </div>
+
+    <footer class="doc-footer">
+      Prepared as a sanitized reference index. Not for redistribution. © 2026 Victor Chun.
+    </footer>
+  </div>
+</body>
+</html>

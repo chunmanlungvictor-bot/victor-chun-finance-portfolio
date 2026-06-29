@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Profile Kit — Victor Chun</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0c1a2e;
+      --gold: #c9a227;
+      --cream: #f7f5f0;
+      --text: #2c3e50;
+      --muted: #5a6b7d;
+      --border: #dde3ea;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1rem 4rem;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .toolbar a, .toolbar button {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-back { background: var(--navy); color: #fff; }
+    .btn-li {
+      background: #0a66c2;
+      color: #fff;
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2.25rem;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .alert {
+      background: #fff8e6;
+      border: 1px solid rgba(201, 162, 39, 0.4);
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+      font-size: 0.88rem;
+      margin-bottom: 2rem;
+    }
+    .alert strong { color: var(--navy); }
+    h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin: 2rem 0 0.75rem;
+    }
+    h2:first-of-type { margin-top: 0; }
+    .copy-block {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 1.1rem 1.25rem;
+      font-size: 0.92rem;
+      white-space: pre-wrap;
+      margin-bottom: 0.5rem;
+    }
+    .copy-hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .checklist {
+      list-style: none;
+      padding: 0;
+    }
+    .checklist li {
+      padding: 0.45rem 0 0.45rem 1.5rem;
+      position: relative;
+      font-size: 0.92rem;
+    }
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+    .exp-entry {
+      margin-bottom: 1.5rem;
+    }
+    .exp-entry h3 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin-bottom: 0.15rem;
+    }
+    .exp-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn-back" href="index.html">← Back to portfolio</a>
+    <a class="btn-li" href="https://www.linkedin.com/in/victor-chun-573181272/edit/" target="_blank" rel="noopener">Open LinkedIn edit profile</a>
+    <button class="btn-back" type="button" onclick="window.print()">Print this kit</button>
+  </div>
+
+  <article class="page">
+    <h1>LinkedIn profile kit</h1>
+    <p class="lead">Copy-paste content to align your LinkedIn with this portfolio. Your current public profile still references an old SWIB / banking-internship About section and outdated role framing — replace it with the blocks below.</p>
+
+    <div class="alert">
+      <strong>I cannot edit LinkedIn for you.</strong> LinkedIn requires you to log in and paste this yourself. After updating, add your portfolio URL to Featured (once deployed) or paste the local path in a message to recruiters.
+    </div>
+
+    <h2>Headline (220 chars max)</h2>
+    <p class="copy-hint">LinkedIn → Edit profile → Headline</p>
+    <div class="copy-block">Product · Strategy · Finance | Energy AI &amp; Infrastructure | Cross-Border Deep-Tech 落地 | VolteAI · UK Real Assets · HKU · San Diego</div>
+
+    <h2>About</h2>
+    <p class="copy-hint">Replace the entire current About (SWIB / Schmidt paragraph). LinkedIn → Edit profile → About</p>
+    <div class="copy-block">Product, strategy, and finance operator at the intersection of energy AI, infrastructure, and cross-border execution.
+
+I turn complex early-stage projects into clear product, finance, and investor-facing narratives — working between senior leadership, technical teams, advisors, and Chinese / English stakeholders.
+
+Current focus areas:
+• WCEEG / VolteAI — distributed-energy platform (product plan, PRD, API spec, investor positioning)
+• Lions Capital / LCM — central London real-estate asset operations (165 Fleet Street &amp; 24 Martin Lane)
+• HKU deep-tech 落地 — 4 active streams: biotech, preventive-health AI, clean energy, AI compute infrastructure
+• Hong Kong Minda — founder-operated multi-currency treasury (HKD / USD / GBP)
+
+Framework: Lab-to-Market Ladder — a staged commercialization model for deep-tech transfer (落地), so cross-department teams see the next step instead of one overwhelming project.
+
+Target roles: Product Strategy · Business-Development Finance · Investment Research · M&amp;A / Diligence · Infrastructure / Project Finance
+
+Education: B.A. Economics, San Diego State University (2023)
+Leadership &amp; Activities: Founding Father, Beta Theta Pi (Epsilon Beta Chapter); AMD Stock Pitch Team Lead (SPC Team 4); Finance &amp; Investment Society; Entrepreneurs Club; Model United Nations.
+Languages: English · Mandarin · Cantonese · Basic French
+Location: San Diego, CA — open to U.S., Hong Kong, China, U.K., and Middle East projects
+
+Portfolio &amp; resume: see Featured section or contact chunmanlungvictor@gmail.com</div>
+
+    <h2>Featured section (recommended)</h2>
+    <ul class="checklist">
+      <li>Add link: portfolio homepage (deploy to Netlify / GitHub Pages when ready)</li>
+      <li>Add link: resume.html (or PDF export after print)</li>
+      <li>Optional: VolteAI or HKU case one-pager when public-safe</li>
+    </ul>
+
+    <h2>Experience — suggested updates</h2>
+    <p class="copy-hint">Add or rewrite entries to match case studies. Keep dates accurate to your records.</p>
+
+    <div class="exp-entry">
+      <h3>WCEEG Tech / VolteAI</h3>
+      <p class="exp-meta">Product, Strategy &amp; Energy-Infrastructure Support · Current</p>
+      <div class="copy-block">Product and technical planning for a distributed-energy operating platform — business plan, PRD, API specification, engineering blueprint, UX, hardware-integration logic, and investor-facing positioning for energy-AI and infrastructure finance layers.</div>
+    </div>
+
+    <div class="exp-entry">
+      <h3>Lions Capital / LCM</h3>
+      <p class="exp-meta">Project Manager / Asset Operations Support · London, UK · 2024 – Present</p>
+      <div class="copy-block">UK commercial real-estate asset operations for 165 Fleet Street (~£24M+ building value basis) and 24 Martin Lane — service-charge budgets (£600K–£730K), VAT &amp; leasing economics, audit packs, owner-control memos, and Owner's Representative construction cost-control (JCT / NEC4).</div>
+    </div>
+
+    <div class="exp-entry">
+      <h3>HKU Healthcare AI &amp; Compute Infrastructure</h3>
+      <p class="exp-meta">Research Lead (Lions Capital) · Hong Kong · Recent</p>
+      <div class="copy-block">Lab-to-market (落地) support across 4 HKU-linked deep-tech streams — PenTide biotech, Crystal Ball preventive-health AI, green-hydrogen catalyst, and AI data-center build-and-repay model. Staged commercialization using Lab-to-Market Ladder Framework.</div>
+    </div>
+
+    <div class="exp-entry">
+      <h3>Hong Kong Minda Information R&amp;D Center Limited</h3>
+      <p class="exp-meta">Founder / Owner — Treasury &amp; Capital Management · 2025 – Present</p>
+      <div class="copy-block">Founder-operated multi-currency HSBC treasury: rough capital under management ~HK$5M+ · ~US$1M · ~£5M+ across time deposits, treasury placement, and cross-border payment workflows.</div>
+    </div>
+
+    <div class="exp-entry">
+      <h3>Remove or archive</h3>
+      <div class="copy-block">• Old About text referencing SWIB / Schmidt / unpaid internship goals
+• Generic "Financial Advisor" at Lion Fund if it no longer reflects Lions Capital / LCM work — rename company to match your current employer spelling (Lions Capital)</div>
+    </div>
+
+    <h2>Skills to pin (top 5)</h2>
+    <div class="copy-block">Product Strategy · Financial Analysis · Investment Research · Cross-Border Operations · Infrastructure Finance</div>
+
+    <h2>Custom URL</h2>
+    <p class="copy-hint">Already set: linkedin.com/in/victor-chun-573181272 ✓</p>
+
+    <h2>After you update</h2>
+    <ul class="checklist">
+      <li>Turn on "Open to work" or recruiter visibility if desired (Product / Strategy / Finance)</li>
+      <li>Connect with 20–30 relevant people (energy, infra, HK/UK cross-border)</li>
+      <li>Post once: short note on energy AI + 落地 framework with link to portfolio</li>
+    </ul>
+  </article>
+</body>
+</html>
